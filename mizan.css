@@ -392,6 +392,21 @@ a.field-hint { color: var(--ink-2); }
 .tools { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); margin-bottom: 16px; }
 .chev { color: var(--ink-3); font-size: 1.5rem; }
 
+/* ===================== Phase 4: invoices ===================== */
+.item-row { display: flex; flex-direction: column; gap: 10px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); margin-bottom: 10px; }
+.item-row .link-btn { align-self: flex-end; }
+.item-grid { display: grid; grid-template-columns: 0.7fr 1.2fr 1.1fr; gap: 8px; align-items: end; }
+.item-amt { min-height: 48px; display: flex; align-items: center; justify-content: flex-end; font-weight: 600; }
+.inv-total { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 2px; border-top: 2px solid var(--gold); font-size: var(--text-lg); }
+.btn-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.receivable { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; text-decoration: none; color: inherit; margin-bottom: 4px; border-left: 3px solid var(--gold); }
+.receivable > span:first-child { display: flex; flex-direction: column; }
+.receivable .label { font-size: var(--text-xs); color: var(--ink-2); }
+.receivable .num { font-weight: 650; font-size: var(--text-lg); }
+.receivable-note { font-size: var(--text-xs); margin: 0 2px 16px; }
+.detail-head .label .chip { margin-left: 6px; vertical-align: middle; }
+.row-meta .chip { margin-left: 4px; }
+
 /* MIZAN — larger screens (tablet / desktop). Mobile is the default. */
 
 @media (min-width: 720px) {
