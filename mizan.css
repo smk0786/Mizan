@@ -33,6 +33,20 @@
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
 
+/* Dark theme: used when chosen in Settings, or automatically when the phone is in dark mode */
+:root[data-theme="dark"] {
+  --ground: #16191B; --surface: #1F2326; --ink: #ECEEEC; --ink-2: #B3B9BC; --ink-3: #858C90; --line: #31373B;
+  --emerald: #3DBB8A; --emerald-soft: #17322A; --red: #E07B78; --red-soft: #3A2221; --gold: #D4AF5F; --gold-soft: #3A321F;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #16191B; --surface: #1F2326; --ink: #ECEEEC; --ink-2: #B3B9BC; --ink-3: #858C90; --line: #31373B;
+    --emerald: #3DBB8A; --emerald-soft: #17322A; --red: #E07B78; --red-soft: #3A2221; --gold: #D4AF5F; --gold-soft: #3A321F;
+    color-scheme: dark;
+  }
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -361,6 +375,22 @@ a.field-hint { color: var(--ink-2); }
 .modal p { color: var(--ink-2); }
 .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
 @media (min-width: 720px) { .modal-backdrop { align-items: center; } }
+
+.edit-hint { color: var(--gold); font-weight: 600; }
+
+/* ===================== Phase 3 ===================== */
+.date-nav { display: grid; grid-template-columns: 48px 1fr 48px; gap: 8px; margin-bottom: 16px; }
+.date-nav .btn { padding: 0; font-size: 1.5rem; }
+.date-nav span.btn { opacity: .35; }
+.date-nav input { min-height: 48px; padding: 0 12px; font: inherit; font-size: 16px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; text-align: center; }
+.facts-total { border-top: 2px solid var(--gold) !important; font-weight: 700; }
+.facts-total dt { color: var(--ink) !important; }
+.diff { padding: 10px 12px; border-radius: var(--r-sm); font-weight: 600; font-size: var(--text-sm); }
+.diff-ok { background: var(--emerald-soft); color: var(--emerald); }
+.diff-short { background: var(--red-soft); color: var(--red); }
+.diff-extra { background: var(--gold-soft); color: var(--gold); }
+.tools { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); margin-bottom: 16px; }
+.chev { color: var(--ink-3); font-size: 1.5rem; }
 
 /* MIZAN — larger screens (tablet / desktop). Mobile is the default. */
 
