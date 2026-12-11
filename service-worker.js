@@ -2,7 +2,7 @@
 // IMPORTANT: when you change ANY app file, bump CACHE_VERSION so phones download the update.
 // Every file the app needs must be listed in APP_FILES (tests/check-precache.js verifies this).
 
-const CACHE_VERSION = 'mizan-v0.4.0-flat';
+const CACHE_VERSION = 'mizan-v0.5.0-flat';
 
 const APP_FILES = [
   './',

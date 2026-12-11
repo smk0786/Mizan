@@ -407,6 +407,36 @@ a.field-hint { color: var(--ink-2); }
 .detail-head .label .chip { margin-left: 6px; vertical-align: middle; }
 .row-meta .chip { margin-left: 4px; }
 
+/* ===================== Phase 5: plan, commitments ===================== */
+.safe-card { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; text-decoration: none; color: inherit; border-left: 3px solid var(--emerald); }
+.safe-card > span:first-child { display: flex; flex-direction: column; }
+.safe-card .label { font-size: var(--text-xs); color: var(--ink-2); }
+.safe-card .num { font-weight: 650; font-size: var(--text-lg); }
+.safe-card .num.out, .figure.out { color: var(--red); }
+.btn-sm { min-height: 36px; padding: 6px 14px; font-size: var(--text-sm); flex-shrink: 0; }
+.due-row { align-items: center; }
+.chip-paid { background: var(--emerald-soft); color: var(--emerald); }
+.chip-overdue { background: var(--red-soft); color: var(--red); }
+.chip-due { background: var(--gold-soft); color: var(--gold); }
+.chip-upcoming, .chip-skipped { background: var(--line); color: var(--ink-2); }
+.row-title .chip { margin-left: 6px; vertical-align: middle; }
+.month-name { align-self: center; text-align: center; font-weight: 600; }
+.plan-line { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.plan-line:last-of-type { border-bottom: 0; }
+.plan-line .num { font-weight: 650; text-align: right; }
+.plan-line .row-meta { grid-column: 1 / -1; }
+.budget-row .row-main { width: 100%; }
+.bar { height: 6px; border-radius: 3px; background: var(--line); margin-top: 8px; overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--emerald); border-radius: 3px; }
+.bar-approaching span { background: var(--gold); }
+.bar-caution span { background: #D9822B; }
+.bar-exceeded span { background: var(--red); }
+.lvl-approaching { color: var(--gold); }
+.lvl-caution { color: #C2701F; }
+.lvl-exceeded { color: var(--red); }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.check input { width: 20px; height: 20px; accent-color: var(--ink); }
+
 /* MIZAN — larger screens (tablet / desktop). Mobile is the default. */
 
 @media (min-width: 720px) {
