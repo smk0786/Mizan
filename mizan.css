@@ -448,6 +448,23 @@ a.field-hint { color: var(--ink-2); }
 #bk-done .btn { margin-top: 10px; }
 #bk-done .note { margin-top: 10px; }
 
+/* ===================== Build 1: PIN lock ===================== */
+body.is-locked .topbar, body.is-locked #view, body.is-locked .bottomnav, body.is-locked #offline-banner { visibility: hidden; }
+#lock-screen { position: fixed; inset: 0; z-index: 1000; background: var(--ground); overflow-y: auto; display: flex; align-items: flex-start; justify-content: center; padding: calc(var(--safe-top) + 48px) 20px calc(var(--safe-bottom) + 24px); }
+.lock-card { width: 100%; max-width: 360px; text-align: center; }
+.lock-card .mark { width: 48px; height: 48px; color: var(--emerald); }
+.lock-card h1 { margin: 8px 0 4px; }
+.lock-card h2 { margin: 12px 0; }
+.lock-card .field, .lock-card .btn, .lock-card .panel { text-align: left; margin-top: 12px; }
+.lock-card .btn-secondary { text-align: center; }
+.lock-card .link-btn { margin-top: 16px; }
+.lock-sub { color: var(--ink-2); }
+#lk-pin { text-align: center; font-size: var(--text-lg); letter-spacing: .4em; }
+.danger-note { border-left: 3px solid var(--red); background: var(--red-soft); }
+.recovery-code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: var(--text-lg); font-weight: 700; letter-spacing: .08em; text-align: center; padding: 14px 8px; margin: 12px 0; background: var(--gold-soft); border-radius: var(--r-sm); user-select: all; }
+.pin-banner { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; margin-bottom: 12px; border-left: 3px solid var(--gold); background: var(--gold-soft); }
+.pin-banner a { color: inherit; text-decoration: none; }
+
 /* MIZAN — larger screens (tablet / desktop). Mobile is the default. */
 
 @media (min-width: 720px) {
