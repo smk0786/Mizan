@@ -465,6 +465,27 @@ body.is-locked .topbar, body.is-locked #view, body.is-locked .bottomnav, body.is
 .pin-banner { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; margin-bottom: 12px; border-left: 3px solid var(--gold); background: var(--gold-soft); }
 .pin-banner a { color: inherit; text-decoration: none; }
 
+/* ===================== Build 2: reports ===================== */
+.rp-actions { display: flex; gap: 10px; margin-bottom: 12px; }
+.rp-actions .btn { flex: 1; }
+.rp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.rp-table { min-width: 100%; font-size: var(--text-sm); }
+.rp-table th, .rp-table td { white-space: nowrap; }
+.rp-table td:first-child, .rp-table th:first-child { white-space: normal; min-width: 96px; }
+.rp-table .r, .rp-table th.r { text-align: right; }
+.rp-table tfoot td { font-weight: 700; border-top: 2px solid var(--line); border-bottom: 0; }
+.rp-in { color: var(--emerald); } .rp-out { color: var(--red); }
+.facts dd.rp-in, .facts dd.rp-out { font-weight: 600; }
+.rp-chart .rp-bar { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.rp-lab { width: 56px; font-size: var(--text-xs); color: var(--ink-2); flex: none; }
+.rp-bars { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.rp-bars i { display: block; height: 7px; border-radius: 3px; min-width: 1px; }
+.rp-i { background: var(--emerald); } .rp-e { background: var(--red); }
+i.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 4px 0 8px; }
+.field-row { display: flex; gap: 10px; } .field-row .field { flex: 1; min-width: 0; }
+.panel-link { text-align: center; margin: 12px 0; }
+[data-f][hidden], #rp-err[hidden] { display: none !important; }
+
 /* MIZAN — larger screens (tablet / desktop). Mobile is the default. */
 
 @media (min-width: 720px) {
