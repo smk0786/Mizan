@@ -2,7 +2,7 @@
 // IMPORTANT: when you change ANY app file, bump CACHE_VERSION so phones download the update.
 // Every file the app needs must be listed in APP_FILES (tests/check-precache.js verifies this).
 
-const CACHE_VERSION = 'mizan-v0.9.0-flat';
+const CACHE_VERSION = 'mizan-v0.10.0-flat';
 
 const APP_FILES = [
   './',
@@ -19,7 +19,11 @@ const APP_FILES = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_VERSION)
-      .then((cache) => cache.addAll(APP_FILES))
+      // cache:'reload' skips the browser's own HTTP cache, so an update can never store OLD copies of the files
+      .then((cache) => Promise.all(APP_FILES.map((f) => fetch(new Request(f, { cache: 'reload' })).then((r) => {
+        if (!r.ok) throw new Error(`Could not download ${f}`); // one missing file cancels the whole update: the old version keeps working
+        return cache.put(f, r);
+      }))))
       .then(() => self.skipWaiting())
   );
 });
