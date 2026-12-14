@@ -486,6 +486,13 @@ i.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; marg
 .panel-link { text-align: center; margin: 12px 0; }
 [data-f][hidden], #rp-err[hidden] { display: none !important; }
 
+/* Invoice dashboard (M1): three compact cards */
+.inv-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
+.inv-cards > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 10px; display: flex; flex-direction: column; min-width: 0; }
+.inv-cards .label { font-size: var(--text-xs); color: var(--ink-2); }
+.inv-cards .num { font-weight: 650; font-size: clamp(0.74rem, 3.5vw, 1rem); white-space: nowrap; font-variant-numeric: tabular-nums; } /* a figure never breaks across lines */
+.inv-cards { gap: 6px; } .inv-cards > div { padding: 10px 8px; }
+
 /* MIZAN — larger screens (tablet / desktop). Mobile is the default. */
 
 @media (min-width: 720px) {
